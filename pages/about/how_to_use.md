@@ -1,7 +1,7 @@
 ---
 title: "How to use the toolkit"
 page_id: "how_to_use"
-contributors: ["Federica Quaglia"]
+contributors: ["Mehdi Zoubiri", "Federica Quaglia"]
 ---
 
 The toolkit is a reference to consult, not a report to read from start

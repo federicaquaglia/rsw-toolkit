@@ -1,7 +1,7 @@
 ---
 title: "About the toolkit"
 page_id: "about"
-contributors: ["Federica Quaglia"]
+contributors: ["Gavin Farrell", "Federica Quaglia"]
 ---
 
 ## Scope of the deliverable
