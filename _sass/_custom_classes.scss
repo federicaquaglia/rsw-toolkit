@@ -1,0 +1,88 @@
+// Extra styling on top of the ELIXIR Toolkit Theme.
+
+/*-----Top navigation-----*/
+// Orange accent line under the navy top bar.
+header .navbar {
+    border-bottom: 4px solid $elixir-orange;
+
+    // Website title: bold, and wraps onto two lines when space is short,
+    // instead of the theme's sideways scrollbar.
+    .navbar-brand,
+    .navbar-brand.overflow-x-auto {
+        overflow-x: visible !important;
+        white-space: normal;
+        display: flex;
+        align-items: center;
+        min-width: 0;
+    }
+
+    .navbar-brand span {
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    // Menu items stay on one line ("How to use", not "How to / use")
+    .navbar-nav > .nav-item > .nav-link {
+        white-space: nowrap;
+    }
+
+    // Menu button on small screens: white on navy
+    .navbar-toggler,
+    .navbar-toggler.text-primary {
+        color: $white !important;
+    }
+
+    // Text typed in the search box stays dark on white
+    #search-input {
+        color: $dark;
+    }
+}
+
+/*-----Page titles-----*/
+#main h1 {
+    font-weight: 700;
+    color: $elixir-navy;
+}
+
+// Short accent line under the page description: ELIXIR orange
+.page-lead::after {
+    background: $elixir-orange;
+}
+
+/*-----Links in page text-----*/
+// Underlined, so they don't rely on colour alone (accessibility)
+main p a, main li a, main td a {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/*-----Sidebar: orange marker on the current page-----*/
+#side-nav .active,
+.sidebar .active {
+    box-shadow: inset 3px 0 0 $elixir-orange;
+}
+
+/*-----Footer bottom bar: white text on navy-----*/
+footer .copyright,
+footer .copyright p,
+footer .copyright a {
+    color: $white;
+}
+
+/*-----Footer logos: one group, same height, small even gaps-----*/
+.footer-logos {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+
+    img {
+        height: 52px;
+        width: auto;
+    }
+
+    img.logo-eu {
+        height: 40px;   // the flag looks heavier than the other logos at the same height
+    }
+}

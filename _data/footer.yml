@@ -1,0 +1,35 @@
+copyright: "Content: ELIXIR-STEERS research software and workflows best-practice toolkit contributors. Licence to be confirmed by the editorial board."
+extra_line: "ELIXIR-STEERS has received funding from the European Union's Horizon Europe research and innovation programme under grant agreement No 101131096."
+# Columns from left to right. The widths add up to 12 (the page grid).
+columns:
+  - type: links
+    title: Toolkit
+    width: 3
+    children:
+      - url_text: About
+        url: /about
+      - url_text: How to use the toolkit
+        url: /how_to_use
+      - url_text: Tools and resources
+        url: /tools_and_resources
+  - type: links
+    title: Get involved
+    width: 3
+    children:
+      - url_text: How to contribute
+        url: /contribute
+      - url_text: Contributors
+        url: /contributors
+      - url_text: RSQKit
+        external_url: https://everse.software/RSQKit/
+  # The four logos as one group, close together (styled in _sass/_custom_classes.scss).
+  # Image paths are relative (no leading /), so they work before and after the move to the custom domain.
+  - type: text
+    width: 6
+    content: |
+      <div class="footer-logos">
+        <a href="https://european-union.europa.eu/" title="European Union"><img class="logo-eu" src="images/Flag_of_Europe.png" alt="European Union flag"></a>
+        <a href="https://elixir-europe.org/" title="ELIXIR"><img src="images/ELIXIR-logo.svg" alt="ELIXIR logo"></a>
+        <a href="https://elixir-europe.org/about-us/how-funded/eu-projects/steers" title="ELIXIR-STEERS"><img src="images/elixir-steers-logo.png" alt="ELIXIR-STEERS logo"></a>
+        <a href="https://biocomputingup.it/" title="BioComputing UP, University of Padova"><img src="images/biocomputingup-logo.png" alt="BioComputing UP logo"></a>
+      </div>

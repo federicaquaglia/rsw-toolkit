@@ -1,0 +1,86 @@
+# =============================================================================
+# Main settings of the website. After changing this file, stop the local
+# preview (Ctrl+C) and start it again: Jekyll does not reload _config.yml.
+# Lines starting with # are comments and are ignored.
+# =============================================================================
+
+title: ELIXIR Research Software and Workflows Toolkit
+# Shown in the browser tab and used by search engines.
+# TO CONFIRM with the editorial board.
+
+topnav_title: Research Software and Workflows Toolkit
+# Shown in the top navigation bar, next to the logo.
+
+topnav_banner: "This website is a draft under development. Content is from ELIXIR-STEERS D2.2 and is not yet final."
+# A banner shown on every page. Delete this line (or put a # in front) before the public launch.
+
+description: "Best practices, quality indicators, services, training and examples from across ELIXIR for developing, maintaining and sharing research software and workflows in the life sciences."
+# Default description for search engines.
+
+remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@8.0.0
+# The theme and its exact version. Keep the version pinned: change it only
+# after reading the release notes (see "Upgrading the theme" in README.md).
+
+date_format: "%-d %B %Y"
+
+# Web analytics. Leave empty until the editorial board decides (only active in production builds).
+gtag:
+matomo:
+matomo_id:
+plausible:
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - SETUP_GUIDE.md
+  - preview.sh
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - templates
+  - _editorial
+
+defaults:
+  # Settings applied to every page, so they don't need repeating in each file.
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      permalink: /:basename
+      layout: "page"
+      sidebar: main
+      coordinators: ["Federica Quaglia", "Silvio Tosatto", "Fotis Psomopoulos", "John Hancock"]
+
+plugins:
+  - elixir-toolkit-theme-plugins
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-github-metadata
+  - jemoji
+  - webrick
+
+theme_variables:
+  theme_color: 023452
+  topnav:
+    brand_logo: images/ELIXIR-logo-white.svg
+    search: true
+    github: true
+  github_buttons:
+    position: top
+    edit_me: true
+    open_issue: true
+    history: true
+  toc:
+    min_headings: 2
+    headings: 'main h2'
+  headings:
+    resource-table-all: Tools and resources on this page
+
+# Address of the GitHub repository, used by the "Edit me" and "Report an issue" buttons.
+# Change to https://github.com/BioComputingUP/rsw-toolkit after moving the repository to the lab organisation.
+github:
+  repository_url: https://github.com/federicaquaglia/rsw-toolkit
+  source:
+    branch: main

@@ -1,0 +1,30 @@
+name: New content
+description: Propose a new page or a substantial addition to the toolkit
+labels: ["new content"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of content
+      options:
+        - ELIXIR service
+        - ELIXIR Community
+        - ELIXIR Platform
+        - ELIXIR Node
+        - Best practice or guidance
+        - Training resource
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to add?
+      description: A short summary, with links to any existing material.
+    validations:
+      required: true
+  - type: input
+    id: orcid
+    attributes:
+      label: Your ORCID
+      description: So we can credit you on the page.

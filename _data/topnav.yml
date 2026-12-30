@@ -1,0 +1,10 @@
+# Links in the top navigation bar. Use external_url instead of url for links to other websites.
+subitems:
+- title: About
+  url: /about
+- title: How to use
+  url: /how_to_use
+- title: Tools and resources
+  url: /tools_and_resources
+- title: Contribute
+  url: /contribute

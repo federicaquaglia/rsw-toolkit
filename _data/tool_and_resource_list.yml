@@ -1,0 +1,548 @@
+# Central table of tools and resources. Each entry appears in the 'Tools and resources on this page'
+# table of the pages listed under related_pages, and on the Tools and resources page.
+# Registry IDs (biotools, fairsharing) still need to be added: see _editorial/EDITORIAL_TODO.md.
+# Documentation: https://elixir-belgium.github.io/elixir-toolkit-theme/resource_table
+
+- id: apicuron
+  name: "APICURON"
+  url: https://apicuron.org/
+  description: Platform that credits curation and other scientific contributions, linked to ORCID
+  related_pages:
+    - about
+    - how_to_use
+    - software_credit
+    - rsqkit_practices
+    - services
+    - apicuron
+    - dome_registry
+    - communities
+    - community_biodiversity
+    - community_idp
+    - community_systems_biology
+    - data_platform
+
+- id: bioconductor
+  name: "Bioconductor"
+  url: https://www.bioconductor.org/
+  description: Open-source R ecosystem of peer-reviewed packages for biological data analysis
+  registry:
+    tess: "Bioconductor"
+  related_pages:
+    - established_practices
+    - services
+    - bioconductor
+    - community_single_cell
+    - tools_platform
+    - nodes
+    - node_es
+    - node_ie
+    - training_providers
+
+- id: bioschemas
+  name: "Bioschemas"
+  url: https://bioschemas.org/
+  description: Community initiative extending schema.org markup for life science resources
+  registry:
+    tess: "Bioschemas"
+  related_pages:
+    - services
+    - bioschemas
+    - dome_registry
+    - communities
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_systems_biology
+    - data_platform
+    - tools_platform
+    - training_platform
+    - training_catalogues
+    - creating_training
+
+- id: biotools
+  name: "bio.tools"
+  url: https://bio.tools/
+  description: ELIXIR registry of software and databases for the life sciences
+  registry:
+    tess: "bio.tools"
+  related_pages:
+    - about
+    - how_to_use
+    - software_credit
+    - services
+    - bioschemas
+    - biotools
+    - ett
+    - galaxy
+    - software_management_wizard
+    - communities
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_single_cell
+    - community_systems_biology
+    - community_domestic_animals
+    - community_rdm
+    - community_human_data
+    - data_platform
+    - tools_platform
+    - nodes
+    - node_be
+    - node_cz
+    - node_fr
+    - node_it
+
+- id: bip-scholar
+  name: "BIP! Scholar"
+  url: https://bip.imsi.athenarc.gr/scholar
+  description: Researcher profiles covering a broad range of research activities and contributions
+  related_pages:
+    - about
+    - how_to_use
+    - software_credit
+    - rsqkit_practices
+    - services
+    - bip_scholar
+    - community_biodiversity
+    - community_idp
+    - community_systems_biology
+
+- id: dome-registry
+  name: "DOME Registry"
+  url: https://registry.dome-ml.org/
+  description: Registry for structured disclosure of machine learning methods in biology
+  related_pages:
+    - how_to_use
+    - ai_best_practices
+    - rsqkit_practices
+    - services
+    - bioschemas
+    - dome_registry
+    - communities
+    - community_idp
+    - data_platform
+    - training_providers
+
+- id: ett
+  name: "ELIXIR Toolkit Theme"
+  url: https://elixir-belgium.github.io/elixir-toolkit-theme/
+  description: Jekyll theme for documentation and toolkit websites
+  related_pages:
+    - about
+    - services
+    - ett
+    - node_uk
+    - governance
+
+- id: galaxy
+  name: "Galaxy"
+  url: https://galaxyproject.org/
+  description: Open-source platform for accessible and reproducible data analysis
+  registry:
+    tess: "Galaxy"
+  related_pages:
+    - about
+    - established_practices
+    - rsqkit_practices
+    - green_computing
+    - services
+    - galaxy
+    - workflowhub
+    - communities
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_single_cell
+    - community_systems_biology
+    - community_domestic_animals
+    - tools_platform
+    - node_cy
+    - node_de
+    - training_catalogues
+    - training_providers
+
+- id: openebench
+  name: "OpenEBench"
+  url: https://openebench.bsc.es/
+  description: ELIXIR platform for scientific benchmarking
+  registry:
+    tess: "OpenEBench"
+  related_pages:
+    - about
+    - how_to_use
+    - ai_best_practices
+    - rsqkit_practices
+    - green_computing
+    - technical_indicators
+    - services
+    - biotools
+    - openebench
+    - software_management_wizard
+    - treecript
+    - communities
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_single_cell
+    - community_systems_biology
+    - tools_platform
+    - nodes
+    - node_be
+    - node_es
+    - node_it
+
+- id: protes
+  name: "proTES"
+  url: https://github.com/elixir-cloud-aai/proTES
+  description: Gateway service for the GA4GH Task Execution Service API
+  related_pages:
+    - about
+    - green_computing
+    - services
+    - protes
+    - community_biodiversity
+    - community_idp
+    - community_systems_biology
+    - compute_platform
+
+- id: ro-crate
+  name: "RO-Crate"
+  url: https://www.researchobject.org/ro-crate/
+  description: Method for packaging research outputs with machine-readable metadata
+  registry:
+    tess: "RO-Crate"
+  related_pages:
+    - about
+    - how_to_use
+    - sensitive_data
+    - services
+    - ro_crate
+    - workflowhub
+    - communities
+    - community_biodiversity
+    - community_idp
+    - community_single_cell
+    - community_systems_biology
+    - community_human_data
+    - data_platform
+    - tools_platform
+    - training_providers
+
+- id: software-management-wizard
+  name: "Software Management Wizard"
+  url: https://smw.dsw.elixir-europe.org/
+  description: Data Stewardship Wizard instance for software management plans
+  related_pages:
+    - about
+    - how_to_use
+    - software_credit
+    - services
+    - biotools
+    - software_management_wizard
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_systems_biology
+    - tools_platform
+    - nodes
+
+- id: treecript
+  name: "Treecript"
+  url: https://github.com/inab/treecript
+  description: Tool that collects resource-use metrics of a Linux process and its descendants
+  related_pages:
+    - how_to_use
+    - green_computing
+    - technical_indicators
+    - services
+    - treecript
+
+- id: workflowhub
+  name: "WorkflowHub"
+  url: https://workflowhub.eu/
+  description: Registry for describing, sharing and publishing computational workflows
+  registry:
+    tess: "WorkflowHub"
+  related_pages:
+    - about
+    - how_to_use
+    - software_credit
+    - services
+    - galaxy
+    - ro_crate
+    - workflowhub
+    - communities
+    - community_3d_bioinfo
+    - community_biodiversity
+    - community_idp
+    - community_single_cell
+    - community_systems_biology
+    - tools_platform
+    - node_es
+    - training_providers
+
+- id: bioconda
+  name: "Bioconda"
+  url: https://bioconda.github.io/
+  description: Bioinformatics channel for the Conda package manager
+  registry:
+    tess: "Bioconda"
+  related_pages:
+    - services
+    - communities
+    - community_domestic_animals
+    - tools_platform
+    - training_providers
+
+- id: biocontainers
+  name: "BioContainers"
+  url: https://biocontainers.pro/
+  description: Community-driven containers for bioinformatics software
+  registry:
+    tess: "BioContainers"
+  related_pages:
+    - services
+    - tools_platform
+    - node_fr
+
+- id: github
+  name: "GitHub"
+  url: https://github.com/
+  description: Platform for hosting, versioning and collaborating on code
+  registry:
+    tess: "GitHub"
+  related_pages:
+    - established_practices
+    - ai_best_practices
+    - software_credit
+    - rsq_definitions
+    - rsq_sources
+    - general_indicators
+    - sensitive_data
+    - ett
+    - software_management_wizard
+    - workflowhub
+    - community_3d_bioinfo
+    - community_biodiversity
+    - data_platform
+    - node_be
+    - node_cy
+    - node_es
+    - node_gr
+    - node_ie
+    - creating_training
+    - training_providers
+    - hackathons
+    - governance
+    - contribute
+
+- id: gitlab
+  name: "GitLab"
+  url: https://about.gitlab.com/
+  description: Platform for hosting, versioning and collaborating on code
+  registry:
+    tess: "GitLab"
+  related_pages:
+    - ett
+    - software_management_wizard
+    - node_be
+    - node_cy
+
+- id: zenodo
+  name: "Zenodo"
+  url: https://zenodo.org/
+  description: General-purpose repository for archiving and citing research outputs, including software
+  registry:
+    tess: "Zenodo"
+  related_pages:
+    - about
+    - software_credit
+    - rsqkit_practices
+    - quality_indicators
+    - community_indicators
+    - community_3d_bioinfo
+    - creating_training
+    - steers_training
+    - governance
+
+- id: software-heritage
+  name: "Software Heritage"
+  url: https://www.softwareheritage.org/
+  description: Universal archive of software source code
+  related_pages:
+    - software_management_wizard
+
+- id: nextflow
+  name: "Nextflow"
+  url: https://www.nextflow.io/
+  description: Workflow management system for scalable and reproducible pipelines
+  registry:
+    tess: "Nextflow"
+  related_pages:
+    - about
+    - established_practices
+    - ai_best_practices
+    - services
+    - workflowhub
+    - communities
+    - community_3d_bioinfo
+    - community_single_cell
+    - community_domestic_animals
+    - node_be
+    - node_cy
+    - training_catalogues
+    - training_providers
+
+- id: nf-core
+  name: "nf-core"
+  url: https://nf-co.re/
+  description: Community collection of curated Nextflow pipelines
+  registry:
+    tess: "nf-core"
+  related_pages:
+    - communities
+    - community_single_cell
+    - community_domestic_animals
+    - training_providers
+
+- id: snakemake
+  name: "Snakemake"
+  url: https://snakemake.github.io/
+  description: Workflow management system based on Python
+  registry:
+    tess: "Snakemake"
+  related_pages:
+    - protes
+    - workflowhub
+    - nodes
+    - node_cy
+    - node_il
+    - training_catalogues
+    - training_providers
+
+- id: cwl
+  name: "Common Workflow Language"
+  url: https://www.commonwl.org/
+  description: Open standard for describing computational workflows
+  registry:
+    tess: "Common Workflow Language"
+  related_pages:
+    - training_providers
+
+- id: tess
+  name: "TeSS"
+  url: https://tess.elixir-europe.org/
+  description: ELIXIR training portal and registry
+  related_pages:
+    - bioschemas
+    - ett
+    - communities
+    - community_rdm
+    - community_human_data
+    - training_platform
+    - node_cz
+    - training
+    - training_catalogues
+    - creating_training
+
+- id: fairsharing
+  name: "FAIRsharing"
+  url: https://fairsharing.org/
+  description: Registry of standards, databases and policies
+  registry:
+    tess: "FAIRsharing"
+  related_pages:
+    - ett
+    - communities
+    - community_biodiversity
+    - community_systems_biology
+    - community_rdm
+    - data_platform
+    - interoperability_platform
+
+- id: rsqkit
+  name: "RSQKit"
+  url: https://everse.software/RSQKit/
+  description: Research Software Quality Kit from the EOSC EVERSE project
+  related_pages:
+    - about
+    - how_to_use
+    - best_practices
+    - software_credit
+    - rsqkit_practices
+    - quality_indicators
+    - rsq_sources
+    - general_indicators
+    - legal_policy
+    - services
+    - apicuron
+    - dome_registry
+    - ett
+    - openebench
+    - community_3d_bioinfo
+    - community_biodiversity
+    - nodes
+    - node_gr
+    - node_hr
+    - node_it
+    - node_uk
+    - governance
+    - contribute
+    - roadmap
+
+- id: rdmkit
+  name: "RDMkit"
+  url: https://rdmkit.elixir-europe.org/
+  description: ELIXIR research data management toolkit
+  registry:
+    tess: "RDMkit"
+  related_pages:
+    - ai_best_practices
+    - sensitive_data
+    - ett
+    - communities
+    - community_rdm
+    - data_platform
+    - interoperability_platform
+    - nodes
+    - node_pt
+    - node_uk
+    - roadmap
+
+- id: data-stewardship-wizard
+  name: "Data Stewardship Wizard"
+  url: https://ds-wizard.org/
+  description: Tool for building data and software management plans
+  registry:
+    tess: "Data Stewardship Wizard"
+  related_pages:
+    - dome_registry
+    - software_management_wizard
+    - community_rdm
+    - interoperability_platform
+    - nodes
+    - node_pt
+
+- id: orcid
+  name: "ORCID"
+  url: https://orcid.org/
+  description: Persistent identifiers for researchers
+  related_pages:
+    - software_credit
+    - services
+    - apicuron
+    - bip_scholar
+    - dome_registry
+    - community_biodiversity
+    - compute_platform
+    - data_platform
+    - contribute
+
+- id: europe-pmc
+  name: "Europe PMC"
+  url: https://europepmc.org/
+  description: Open archive of life science literature
+  registry:
+    tess: "Europe PMC"
+  related_pages:
+    - ai_best_practices

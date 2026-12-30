@@ -1,0 +1,36 @@
+// Theme variables that override the ELIXIR Toolkit Theme defaults.
+// Full list: https://github.com/ELIXIR-Belgium/elixir-toolkit-theme/blob/main/_sass/_variables.scss
+
+/*-----Headings-----*/
+$h2-color: $elixir-navy;
+
+/*-----Top navigation: navy bar, white text, orange accents (as on elixir-europe.org)-----*/
+$topnav-bg: $elixir-navy;
+$topnav-title-color: $white;
+$topnav-searchbar: $white;
+$topnav-link-color: $white;
+$topnav-link-color-active: $elixir-orange;          // orange on navy: 4.8:1
+$topnav-link-bg-active: rgba($white, 0.08);
+$topnav-break-color: rgba($white, 0.35);
+
+/*-----Sidebar-----*/
+$sidebar-link-color-active: $elixir-navy;
+$sidebar-link-bg-active: rgba($elixir-orange, 0.15);
+
+/*-----Section navigation tiles-----*/
+$nav-card-bg-hover: rgba($elixir-orange, 0.10);
+$nav-card-arrow-bg: rgba($elixir-orange, 0.18);
+$nav-card-arrow-color: $elixir-navy;
+$nav-card-arrow-bg-hover: $elixir-orange;
+$nav-card-arrow-color-hover: $elixir-navy;
+
+/*-----Page metadata (contributors box)-----*/
+$page-metadata-bg: rgba($elixir-orange, 0.10);
+
+/*-----Default badge-----*/
+$badge-bg-hover: $elixir-navy;
+
+/*-----Footer: navy bottom bar-----*/
+$footer-link-color-hover: $elixir-orange-dark;
+$footer-copyright-bg: $elixir-navy;
+$footer-ett: $white;

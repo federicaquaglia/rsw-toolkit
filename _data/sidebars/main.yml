@@ -1,0 +1,188 @@
+title: Home
+title_url: /
+subitems:
+  - title: "About"
+    icon: icon-info
+    subitems:
+      - title: "About the toolkit"
+        url: /about
+      - title: "How to use the toolkit"
+        url: /how_to_use
+      - title: "Research software definitions"
+        url: /software_definitions
+      - title: "Conclusions"
+        url: /conclusions
+      - title: "Sustainability and governance"
+        url: /governance
+      - title: "Acronyms"
+        url: /acronyms
+  - title: "Best practices"
+    icon: icon-list-checks
+    subitems:
+      - title: "Overview"
+        url: /best_practices
+      - title: "Established best practices"
+        url: /established_practices
+      - title: "AI best practices related to software"
+        url: /ai_best_practices
+      - title: "Credit and recognition of research software"
+        url: /software_credit
+      - title: "RSQKit best practices, task pages and Research Software Stories"
+        url: /rsqkit_practices
+  - title: "Quality indicators"
+    icon: icon-gauge
+    subitems:
+      - title: "Overview"
+        url: /quality_indicators
+      - title: "Definitions"
+        url: /rsq_definitions
+      - title: "Sources of RSQ indicators and ELIXIR-STEERS contributions"
+        url: /rsq_sources
+      - title: "ELIXIR Communities RSQ indicators"
+        url: /community_indicators
+      - title: "Green computing indicators & sustainability guidance"
+        url: /green_computing
+      - title: "General RSQ indicators"
+        url: /general_indicators
+      - title: "Technical and benchmarking indicators from WP3"
+        url: /technical_indicators
+      - title: "Measuring software service impact"
+        url: /service_impact
+  - title: "Sensitive data & legal"
+    icon: icon-shield-check
+    subitems:
+      - title: "Overview"
+        url: /sensitive_data_legal
+      - title: "Sensitive data and software"
+        url: /sensitive_data
+      - title: "Legal and policy considerations"
+        url: /legal_policy
+  - title: "ELIXIR services"
+    icon: icon-wrench
+    subitems:
+      - title: "Overview"
+        url: /services
+      - title: "APICURON"
+        url: /apicuron
+      - title: "Bioconductor"
+        url: /bioconductor
+      - title: "Bioschemas"
+        url: /bioschemas
+      - title: "bio.tools"
+        url: /biotools
+      - title: "BIP! Scholar"
+        url: /bip_scholar
+      - title: "DOME Registry"
+        url: /dome_registry
+      - title: "ELIXIR Toolkit Theme"
+        url: /ett
+      - title: "Galaxy"
+        url: /galaxy
+      - title: "OpenEBench"
+        url: /openebench
+      - title: "proTES"
+        url: /protes
+      - title: "RO-Crate"
+        url: /ro_crate
+      - title: "Software Management Wizard"
+        url: /software_management_wizard
+      - title: "Treecript"
+        url: /treecript
+      - title: "WorkflowHub"
+        url: /workflowhub
+  - title: "ELIXIR Communities"
+    icon: icon-users
+    subitems:
+      - title: "Overview"
+        url: /communities
+      - title: "3D-BioInfo"
+        url: /community_3d_bioinfo
+      - title: "Biodiversity"
+        url: /community_biodiversity
+      - title: "Intrinsically Disordered Proteins"
+        url: /community_idp
+      - title: "Single-Cell Omics"
+        url: /community_single_cell
+      - title: "Systems Biology"
+        url: /community_systems_biology
+      - title: "Domestic Animals Genome and Phenome"
+        url: /community_domestic_animals
+      - title: "Research Data Management"
+        url: /community_rdm
+      - title: "Federated Human Data"
+        url: /community_human_data
+  - title: "ELIXIR Platforms"
+    icon: icon-server
+    subitems:
+      - title: "Overview"
+        url: /platforms
+      - title: "Compute Platform"
+        url: /compute_platform
+      - title: "Data Platform"
+        url: /data_platform
+      - title: "Interoperability Platform"
+        url: /interoperability_platform
+      - title: "Tools Platform"
+        url: /tools_platform
+      - title: "Training Platform"
+        url: /training_platform
+  - title: "ELIXIR Nodes"
+    icon: icon-map-pin
+    subitems:
+      - title: "Overview"
+        url: /nodes
+      - title: "ELIXIR-BE"
+        url: /node_be
+      - title: "ELIXIR-CY"
+        url: /node_cy
+      - title: "ELIXIR-CZ"
+        url: /node_cz
+      - title: "ELIXIR-DE"
+        url: /node_de
+      - title: "ELIXIR-ES"
+        url: /node_es
+      - title: "ELIXIR-FR"
+        url: /node_fr
+      - title: "ELIXIR-GR"
+        url: /node_gr
+      - title: "ELIXIR-HR"
+        url: /node_hr
+      - title: "ELIXIR-IE"
+        url: /node_ie
+      - title: "ELIXIR-IL"
+        url: /node_il
+      - title: "ELIXIR-IT"
+        url: /node_it
+      - title: "ELIXIR-PT"
+        url: /node_pt
+      - title: "ELIXIR-SE"
+        url: /node_se
+      - title: "ELIXIR-UK"
+        url: /node_uk
+  - title: "Training"
+    icon: icon-graduation-cap
+    subitems:
+      - title: "Overview"
+        url: /training
+      - title: "Training catalogues and portals"
+        url: /training_catalogues
+      - title: "Creating and sharing training for software and services"
+        url: /creating_training
+      - title: "Software and workflows training platforms and providers"
+        url: /training_providers
+      - title: "Hackathons"
+        url: /hackathons
+      - title: "ELIXIR-STEERS training and capacity-building activities"
+        url: /steers_training
+  - title: Contribute
+    icon: icon-git-pull-request
+    subitems:
+      - title: How to contribute
+        url: /contribute
+      - title: Roadmap
+        url: /roadmap
+      - title: Contributors
+        url: /contributors
+  - title: Tools and resources
+    icon: icon-compass
+    url: /tools_and_resources

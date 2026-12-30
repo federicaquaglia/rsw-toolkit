@@ -1,0 +1,13 @@
+# Organisations that can be listed in the 'supported_by' field of pages and in the footer.
+- name: ELIXIR-STEERS
+  image_url: /images/elixir-steers-logo.png
+  pid: https://cordis.europa.eu/project/id/101131096
+  expose: true
+  type: funder
+  url: https://elixir-europe.org/about-us/how-funded/eu-projects/steers
+- name: ELIXIR Europe
+  image_url: /images/ELIXIR-logo.svg
+  pid:
+  expose: true
+  type: infrastructure
+  url: https://elixir-europe.org/

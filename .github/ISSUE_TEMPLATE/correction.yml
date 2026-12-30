@@ -1,0 +1,17 @@
+name: Correction or update
+description: Report an error, a broken link or outdated information
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address or title of the page.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs to change?
+    validations:
+      required: true

@@ -1,0 +1,211 @@
+# Contributors to the toolkit, generated from Annex A of ELIXIR-STEERS D2.2.
+# Names must match exactly the names used in the 'contributors', 'editors' and
+# 'coordinators' fields of the pages. Optional extra fields: git (GitHub username),
+# email, role, image_url. See https://elixir-belgium.github.io/elixir-toolkit-theme/contributors
+
+"Federica Quaglia":
+    orcid: 0000-0002-0341-4888
+    affiliation: "UNIPD"
+
+"Gavin Farrell":
+    orcid: 0000-0001-5166-8551
+    affiliation: "UNIPD"
+
+"Mehdi Zoubiri":
+    orcid: 0000-0003-3202-8270
+    affiliation: "UNIPD"
+
+"Nanjiang Shu":
+    orcid: 0000-0002-3537-2387
+    affiliation: "SciLifeLab"
+
+"Konstantinos Koumpouras":
+    orcid: 0000-0001-5598-4703
+    affiliation: "SciLifeLab"
+
+"Nicola Soranzo":
+    orcid: 0000-0003-3627-5340
+    affiliation: "EI"
+
+"Bert Droesbeke":
+    orcid: 0000-0003-0522-5674
+    affiliation: "VIB"
+
+"Rafael Andrade Buono":
+    orcid: 0000-0002-6675-3836
+    affiliation: "VIB"
+
+"Pier Luigi Martelli":
+    orcid: 0000-0002-0274-5669
+    affiliation: "UNIBO"
+
+"Castrense Savojardo":
+    orcid: 0000-0002-7359-0633
+    affiliation: "UNIBO"
+
+"Styliani-Christina Fragkouli":
+    orcid: 0000-0003-4067-7123
+    affiliation: "CERTH"
+
+"Nils-Christian Lübke":
+    orcid: 0009-0009-4801-9978
+    affiliation: "FZJ"
+
+"Anastasis Oulas":
+    orcid: 0000-0002-9350-7577
+    affiliation: "CING"
+
+"Maria Doyle":
+    orcid: 0000-0003-4847-8436
+    affiliation: "University of Limerick"
+
+"Salvador Capella-Gutierrez":
+    orcid: 0000-0002-0309-604X
+    affiliation: "BSC"
+
+"Irena Maus":
+    orcid: 0000-0003-3335-9514
+    affiliation: "FZJ"
+
+"Alexander Botzki":
+    orcid: 0000-0001-6691-4233
+    affiliation: "VIB"
+
+"Katharina Heil":
+    orcid: 0000-0003-3341-3736
+    affiliation: "ELIXIR"
+
+"Luiz Gadelha":
+    orcid: 0000-0002-8122-9522
+    affiliation: "Heidelberg University"
+
+"Brane Leskošek":
+    orcid: 0000-0001-5202-2349
+    affiliation: "Uni-LJ"
+
+"Radka Svobodová":
+    orcid: 0000-0002-3840-8760
+    affiliation: "CEITEC-MU"
+
+"Mijke Jetten":
+    orcid: 0000-0001-9114-2896
+    affiliation: "Health-RI"
+
+"Karel Berka":
+    orcid: 0000-0001-9472-2589
+    affiliation: "UPOL"
+
+"Shoaib Sufi":
+    orcid: 0000-0001-6390-2616
+    affiliation: "UNIMAN"
+
+"Wolmar Nyberg Åkerström":
+    orcid: 0000-0002-3890-6620
+    affiliation: "UU"
+
+"Selim Kalayci":
+    orcid: 0000-0002-5468-1273
+    affiliation: "ELIXIR"
+
+"Vassilios Ioannidis":
+    orcid: 0000-0002-4209-2578
+    affiliation: "SIB"
+
+"Alexander Kanitz":
+    orcid: 0000-0002-3468-0652
+    affiliation: "SIB"
+
+"Danielle Welter":
+    orcid: 0000-0003-1058-2668
+    affiliation: "LNDS"
+
+"Kisun Pokharel":
+    orcid: 0000-0002-4924-946X
+    affiliation: "Luke"
+
+"Jorge Miguel Silva":
+    orcid: 0000-0002-6331-6091
+    affiliation: "UA"
+
+"Jorge Jiménez de la Morena":
+    orcid: 0009-0004-2953-7650
+    affiliation: "CNB-CSIC"
+
+"Gabor Erdos":
+    orcid: 0000-0001-6218-5192
+    affiliation: "ELTE"
+
+"Kevin Rue-Albrecht":
+    orcid: 0000-0003-3899-3872
+    affiliation: "University of Oxford"
+
+"Hervé Ménager":
+    orcid: 0000-0002-7552-1009
+    affiliation: "Institut Pasteur"
+
+"Jorge Oliveira":
+    orcid: 0000-0001-6425-2176
+    affiliation: "BioData.pt"
+
+"Solenne Correard":
+    orcid: 0000-0002-0554-5443
+    affiliation: "IRISA"
+
+"Henning Hermjakob":
+    orcid: 0000-0001-8479-0262
+    affiliation: "EMBL-EBI"
+
+"Anthony Bretaudeau":
+    orcid: 0000-0003-0914-2470
+    affiliation: "IRISA"
+
+"Patrick Ruch":
+    orcid: 0000-0002-3374-2962
+    affiliation: "SIB"
+
+"Antonela Blazekovic":
+    orcid: 0000-0002-3669-7941
+    affiliation: "MEF"
+
+"Jonathan Tedds":
+    orcid: 0000-0003-2829-4584
+    affiliation: "ELIXIR"
+
+"Fotis Psomopoulos":
+    orcid: 0000-0002-0222-4273
+    affiliation: "CERTH"
+
+"John Hancock":
+    orcid: 0000-0003-2991-2217
+    affiliation: "UL - SI"
+
+"Silvio Tosatto":
+    orcid: 0000-0003-4525-7793
+    affiliation: "UNIPD"
+
+"Daniel Wibberg":
+    orcid: 0000-0002-1331-4311
+    affiliation: "Bielefeld University (de.NBI)"
+
+"Thanasis Vergoulis":
+    orcid: 0000-0003-0555-4128
+    affiliation: "Athena Research Center"
+
+"Marek Suchánek":
+    orcid: 0000-0001-7525-9218
+    affiliation: "Czech Technical University in Prague"
+
+"Omar Attafi":
+    orcid: 0009-0002-2327-9430
+    affiliation: "University of Padova"
+
+"Adel Bouhraoua":
+    orcid: 0000-0001-9531-6339
+
+"Louiza Kalokairinou":
+    orcid: 0000-0002-5787-6535
+    affiliation: "ELIXIR Hub"
+
+"Dan Ben-Avraham":
+    orcid: 0000-0001-7883-8936
+    affiliation: "Weizmann Institute of Science (ELIXIR Israel)"
